@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# vite/ts cache
+*.tsbuildinfo
+
+# local screenshots / playwright
+shots/
+.playwright-mcp/
+
+# logs
+*.log
+npm-debug.log*
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
+
+# env
+.env
+.env.*
